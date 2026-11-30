@@ -10,6 +10,7 @@ Vermeld hier ook mogelijke interferenties, knelpunten, ...
 
 - Om een zo groot mogelijke getijdenzone te kunnen bemonsteren (tussen hoogwater en laagwater/LAT) dient de staalname te gebeuren bij extreem laagtij, zodat ook de benthosgemeenschap van extreem laagwater bemonsterd kan worden.
   De omstandigheden zijn hiervoor ideaal in de voorjaars (maart)- of najaarperiode (september/oktober).
+  De voorjaarperiode is niet wenselijk gezien de voorgaande wintermortaliteit (densiteiten van soorten zullen in deze periode laag zijn).
 
 - Weersomstandigheden; Bij een sterke wind zal het getij niet zijn normale cyclus volgen en kunnen locaties bij laagwater niet toegankelijk zijn (indien de wind de golven hoger het strand op stuwt).
   Het is dus aangeraden om bij een relatief kalme zee het veldwerk uit te voeren.
@@ -17,3 +18,9 @@ Vermeld hier ook mogelijke interferenties, knelpunten, ...
 - Voer het veldwerk steeds met minstens 2 personen uit.
   Dit om de werklast doenbaar te houden en een veilige marge tussen staalnamepunten te behouden (het getij wacht op niemand).
   Ook in het licht van veiligheid (werk nabij water en in de brandingszone) is dit aangewezen.
+
+- Lokale variatie in het strandprofiel: Zwinnen en geulen op het strand kunnen voor veel variatie zorgen in bemonsterde soorten en densiteiten en een vertekend beeld geven van de algehele toestand van het strand.
+  Door op voorhand de locaties te screenen om locaties met een meer gelijdelijke overgang van hoog- naar laagwaterlijn te selecteren voor het veldwerk kan deze variatie voorkomen worden.
+
+- Locatie ten opzichte van strandhoofden (golfbrekers, rijen van paaltjes, pieren etc.): Probeer steeds ver genoeg van strandhoofden het transect uit te voeren of tussen 2 strandhoofden in.
+  Dit om het hoogdynamische deel van het Noordzeestrand te bemonsteren.

@@ -8,13 +8,15 @@ Van zodra de locaties (stranden) gekozen zijn en de planning vastligt kunnen exa
 Belangrijk hiervoor is rekening te houden met de getijdencyclus.
 De staalname moet uitgevoerd worden van hoogwater (de hoogste waterstand) tot laagwater (de laagste waterstand, kort voor het water weer begint te stijgen).
 De tijden van hoog- en laagwater worden op voorhand opgezocht (zie Getijtafels Kust aangeleverd door MDK van Nieuwpoort, Oostende, Blankenberge en Zeebrugge) en het moment van staalname wordt hierop afgestemd.
+Het is aangewezen om op voorhand a.d.h.v. orthofoto's en een veldbezoek de transecten te kiezen.
+Zorg dat het transect ver genoeg van eventuele aanwezige strandhoofden ligt en een continue overgang van hoog- naar laagwater garandeert (zie ook hoofdstuk beperkingen van het protocol).
 
 Elk half uur wordt een nieuw punt bemonsterd, leg deze tijdstippen op voorhand vast in de in te vullen dataset (Appsheet via smartphone is makkelijk raadpleegbaar in het veld).
 
 Er wordt ruim op voorhand op locatie afgesproken om het getij niet te missen.
 Eens aan het hoogwaterpunt op het afgesproken uur van de getijtafel kan er gestart worden met de veldprocedure.
 
-Laad al het materiaal in de strandkar (dubbelcheck dat alles mee is, er is geen tijd om tussendoor nog materiaal te gaan halen).
+Laad al het materiaal in de strandkar (dubbelcheck dat alles mee is, er is vaak geen tijd om tussendoor nog materiaal te gaan halen).
 
 ## Uitvoering
 
@@ -32,7 +34,7 @@ Elk half uur wordt er een nieuw punt bemonsterd langs de terugtrekkende zee tot 
 
 Gebruik de Trimble-GPS om het staalnamepunt te digitaliseren.
 Steek hierna een stok op de exacte plek van inmeten.
-Dit is belangrijk voor deel 2 van het veldwerk (zie In het veld (deel 2)).
+Aan de hand van de stokken kan het afgelegde traject beter gevisualiseerd worden (om een rechte lijn aan te houden).
 
 #### Staalname benthos
 
@@ -43,8 +45,11 @@ Neem een foto van de boxcore (waarop omliggende strand zichtbaar is) en voer dit
 Per staalnamepunt heb je zo 2 foto's van de boxcore waarop het sediment te zien is.
 Noteer de hoogte (vanaf de rand tot de bodem) tot waar de boxcore uitsteekt (in de Appsheet).
 Fixeer de stalen met F-solv; gebruik hiervoor handschoenen.
-Vul de potten zodat ze volledig ondergedompeld zijn in de vloeistof.
+Vul de potten zodat ze volledig ondergedompeld zijn in de vloeistof (vuistregel = 1 eenheid staal + 1 eenheid F-solv per pot).
 Schud en keer de potten zodat de vloeistof in het volledige staal gemengd is.
+
+Indien de zeef verstopt raakt met schelpfragmenten kan het zeven moeizamer gaan.
+Gebruik in dit geval een borstel om de verstopte gaten weer vrij te maken.
 
 #### Staalname sediment
 
@@ -61,13 +66,13 @@ Noteer de saliniteit (sal), zuurstof (% O2) en conductiviteit (µS/cm) in het no
 
 ### In het veld (deel 2)
 
-Nadat er tot aan de laagwaterlijn bemonsterd is wordt er teruggegaan naar elke staalnamelocatie (gemarkeerd met een stok) om de schelpkokerworm-kokertjes en wadpierhoop-densiteiten te bepalen.
+Nadat er tot aan de laagwaterlijn bemonsterd is wordt een transecttelling van schelpkokerwormkokertjes uitgevoerd ter hoogte van de laagwaterlijn.
 
-#### Schelpkokerworm- en wadpier-telling
+#### Schelpkokerwormtelling
 
-Leg het rooster plat op de grond op 2 willekeurige plaatsen bij het staalnamepunt.
-Neem een foto van het rooster van bovenaf (2 in totaal per staalnamepunt) en upload dit in de Appsheet.
-Zorg ervoor dat het frame en de bodem goed zichtbaar is op de foto (genoeg belichting, etc.).
+Over een afstand van 100 meter wordt het strand afgelopen ongeveer 10 meter boven de laagwaterlijn.
+Alle hoopjes 1 meter links en rechts van de waarnemer worden geteld aan de hand van een mechanische teller.
+Het totaal wordt genoteerd (? in de Appsheet of in een notitieboekje).
 
 ```{=html}
 <!--
@@ -76,16 +81,25 @@ Subtitels gebruiken om elke stap te omschrijven.
 -->
 ```
 
+### In het veld (deel 3) - nazorg materiaal
+
+De strandkar wordt na afloop van het veldwerk afgespoeld (hogedrukreiniger) met (zoet) water om het zout af te spoelen.
+Indien dit niet gebeurd dan zal het ijzer snel roesten en zullen de strandkarren snel kapot gaan.
+
+De zeef wordt ook achteraf schoongespoten (hogedrukreiniger) om de gaten van de zeef vrij te maken.
+
 ### Labo-verwerking
-
-#### Visuele screening schelpkokerworm-kokertjes en wadpier-hoopjes
-
-Laad de foto's in van de roosters (Google drive?) op een desktop/laptop.
-Op elke foto worden de aantallen schelpkokerworm-kokertjes en wadpier-hoopjes geteld en genoteerd naast de staalnamecode.
 
 #### Benthos-verwerking
 
-//////////
+Na minstens 90 dagen na staalname wordt de benthos-verwerking uitgevoerd.
+Dit om de F-Solv voldoende tijd te geven om de biota in de stalen te fixeren (stabilisatieperiode).
+
+Via Bengaals Roze worden biota in de stalen gekleurd om het onderscheid tussen schelpengruis en organismen eenvoudiger te maken.
+
+#### Biomassa-bepaling
+
+Het natgewicht van de ingezamelde organismen wordt bepaald.
 
 ## Registratie en bewaring van resultaten
 

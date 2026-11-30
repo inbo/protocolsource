@@ -33,8 +33,6 @@ Vermeld bijvoorbeeld niet staalnamepotje, maar wel: vierkant flesje, volume 250 
 
 - **Emmer** en **spuitfles**
 
-- **Raster** van 50\*50 cm (?) voor wadpier/schelpkokerworm-tellingen
-
 - **Waadpak** (eventueel laarzen)
 
 - **Strandkar** om materiaal te vervoeren
@@ -51,7 +49,11 @@ Vermeld bijvoorbeeld niet staalnamepotje, maar wel: vierkant flesje, volume 250 
 
 - **Schepje** of lepels om zeef mee te legen
 
+- **Borstel** om zeef mee te kuisen
+
 - **Handschoenen** om F-solv te hanteren
+
+- **Mechanische teller** voor de schelpkokerwormtelling
 
 - Warme en waterdichte kledij en reservekleding
 
@@ -71,3 +73,4 @@ Opgelet: giet altijd zwavelzuur bij water en nooit omgekeerd!
 ```
 
 - **F-solv** om n het veld stalen mee te fixeren
+- **Bengaals roze** om organismen in de stalen te kleuren
