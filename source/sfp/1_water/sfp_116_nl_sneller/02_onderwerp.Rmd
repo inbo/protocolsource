@@ -2,11 +2,27 @@
 
 ## Definities en afkortingen
 
-```{=html}
-<!--
-Definities van begrippen en afkortingen die noodzakelijk zijn om dit document te begrijpen en het protocol op een gepaste manier te kunnen uitvoeren.
--->
-```
+**Oppervlaktewater**: al het permanent of op geregelde tijdstippen stilstaande of stromende water op het landoppervlak, aan de landzijde van de basislijn vanaf waar de breedte van de territoriale zee wordt gemeten (DIW 2003).
+
+**Sapropelium**: rottingsslib; afzetting van organisch sediment in anaerobe omstandigheden.
+
+**Sneller diepte**: diepte tot waarop de zwart-witte schijf visueel waarneembaar is in de Sneller-buis.
+De Sneller-diepte geeft een indicatie van de helderheid en doorzichtbaarheid van de waterkolom.
+
+**Sneller-buis**: (zie Materiaal) is een ondoorzichtige, afgesloten PVC buis volledig gevuld met oppervlaktewater van het te onderzoeken waterlichaam waarin een zwart-witte schijf bevestigd aan een metalen staaf wordt neergelaten.
+De Sneller-diepte is de diepte, in centimeter, waarop de zwart-witte schijf niet meer visueel waarneembaar is.
+
+**Waterbodem**: bodemsubstraat dat zich onder de waterkolom bevindt, inclusief slib en sapropelium.
+
+**Waterdiepte**: verticale afstand tussen het wateroppervlak en de waterbodem.
+Hierbij wordt de dikte van de sedimentlaag zoals slib niet meegerekend.
+
+**Waterkolom**: de diepte van het water gemeten vanaf de waterspiegel (het wateroppervlak) tot de waterbodem.
+
+**Zichtdiepte**: maat voor de diepte tot waarop licht in de waterkolom doordringt.
+Dit is de diepte waarop ongeveer nog 5% van het zonlicht doordringt in het water.
+<!-- klop voorgaande zin? Berekend als ?????. -->
+
 ## Doelstelling en toepassingsgebied
 
 <!-- description: start -->
