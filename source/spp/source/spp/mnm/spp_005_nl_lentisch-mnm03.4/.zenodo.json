@@ -1,0 +1,84 @@
+{
+  "description": "",
+  "title": "Bemonstering van de waterkolom en beschrijving van steekproefeenheden van het meetnet eutrofiëring van het oppervlaktewater (SURF_03.4) van de Meetnetten Natuurlijk Milieu.",
+  "upload_type": "publication",
+  "access_right": "open",
+  "license": "CC-BY 4.0",
+  "language": "nld",
+  "keywords": [
+    "lentisch",
+    "staalname",
+    "oppervlaktewater",
+    "mnm",
+    "stilstaand"
+  ],
+  "publisher": "Instituut voor Natuur- en Bosonderzoek (INBO)",
+  "contributors": [
+    {
+      "name": "De Troyer, Niels",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0001-7711-7547",
+      "type": "contactperson"
+    },
+    {
+      "name": "Adolf, Janne",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0001-6064-9803",
+      "type": "other"
+    },
+    {
+      "name": "Leyssen, An",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0003-3537-286X",
+      "type": "other"
+    },
+    {
+      "name": "Packet, Jo",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0001-5590-323X",
+      "type": "other"
+    },
+    {
+      "name": "De Dobbelaer, Tom",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0001-7636-997X",
+      "type": "other"
+    },
+    {
+      "name": "Research Institute for Nature and Forest (INBO)",
+      "type": "rightsholder"
+    }
+  ],
+  "creators": [
+    {
+      "name": "De Troyer, Niels",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0001-7711-7547"
+    },
+    {
+      "name": "De Maegdt, Emma",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0009-0002-2315-1816"
+    },
+    {
+      "name": "Stockmans, Wim",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0009-0009-1899-9653"
+    },
+    {
+      "name": "Provez, Lise",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0009-0001-4735-3271"
+    },
+    {
+      "name": "Wuyts, Karen",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0002-3371-6828"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "inbo"
+    }
+  ]
+}

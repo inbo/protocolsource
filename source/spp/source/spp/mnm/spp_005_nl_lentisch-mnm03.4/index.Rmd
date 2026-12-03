@@ -1,0 +1,153 @@
+---
+title: "Bemonstering van de waterkolom en beschrijving van steekproefeenheden van het meetnet eutrofiëring van het oppervlaktewater (SURF_03.4) van de Meetnetten Natuurlijk Milieu"
+author:
+  - name:
+      given: "Niels"
+      family: "De Troyer"
+    email: "niels.detroyer@inbo.be"
+    orcid: "0000-0001-7711-7547"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+    corresponding: true
+  - name:
+      given: "Emma"
+      family: "De Maegdt"
+    email: "emma.demaegdt@inbo.be"
+    orcid: "0009-0002-2315-1816"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+  - name:
+      given: "Wim"
+      family: "Stockmans"
+    email: "wim.stockmans@inbo.be"
+    orcid: "0009-0009-1899-9653"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+  - name:
+      given: "Lise"
+      family: "Provez"
+    email: "lise.provez@inbo.be"
+    orcid: "0009-0001-4735-3271"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+  - name:
+      given: "Karen"
+      family: "Wuyts"
+    email: "karen.wuyts@inbo.be"
+    orcid: "0000-0002-3371-6828"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+reviewer:
+  - name:
+      given: "Janne"
+      family: "Adolf"
+    email: "Janne.adolf@inbo.be"
+    orcid: "0000-0001-6064-9803"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+  - name:
+      given: "An"
+      family: "Leyssen"
+    email: "an.leyssen@inbo.be"
+    orcid: "0000-0003-3537-286X"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+  - name:
+      given: "Jo"
+      family: "Packet"
+    email: "jo.packet@inbo.be"
+    orcid: "0000-0001-5590-323X"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+  - name:
+      given: "Tom"
+      family: "De Dobbelaer"
+    email: "tom.dedobbelaer@inbo.be"
+    orcid: "0000-0001-7636-997X"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+file_manager:
+  - name:
+      given: "Niels"
+      family: "De Troyer"
+    email: "niels.detroyer@inbo.be"
+    orcid: "0000-0001-7711-7547"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+keywords: ['lentisch','staalname','oppervlaktewater','mnm','stilstaand']
+language: nl
+lang: nl-BE
+date: "`r Sys.Date()`"
+protocol_code: spp-005-nl
+version_number: "2026.03"
+template_name: spp
+project_name: source/spp/mnm
+community: "inbo"
+publisher: Instituut voor Natuur- en Bosonderzoek (INBO)
+rightsholder:
+  - name:
+      given: Instituut voor Natuur- en Bosonderzoek (INBO)
+    email: info@inbo.be
+    ror: 00j54wy13
+funder:
+  - name:
+      given: Instituut voor Natuur- en Bosonderzoek (INBO)
+    email: info@inbo.be
+    ror: 00j54wy13
+site: bookdown::bookdown_site
+bibliography: referenties.yaml
+link-citations: TRUE
+license: CC-BY 4.0
+csl: https://raw.githubusercontent.com/citation-style-language/styles/master/research-institute-for-nature-and-forest.csl
+---
+
+```{=html}
+<!--
+Instructies bij opmaak van het protocol:
+
+Hieronder vind je de verschillende onderdelen van een protocol.
+In de bijhorende losse `Rmd` bestanden vind je een beschrijving wat er bij elk onderdeel vermeld moet worden.
+Het is in die bestanden dat je moet editeren.
+Niet alle onderdelen zijn altijd van toepassing.
+Laat in die gevallen de titel hoofdingen staan en vermeld expliciet "niet van toepassing".
+-->
+```
+```{r setup, include=FALSE}
+library(knitr)
+opts_chunk$set(
+  echo = FALSE,
+  eval = TRUE,
+  dpi = 300,
+  fig.width = 150 / 25.4,
+  fig.height = 100 / 25.4,
+  out.width = "100%",
+  warning = FALSE,
+  error = TRUE,
+  message = FALSE
+)
+library(dplyr)
+library(purrr)
+library(protocolhelper)
+library(pander)
+panderOptions("table.alignment.default", "left")
+metadata <- rmarkdown::metadata
+path_to_protocol <- get_path_to_protocol(metadata$protocol_code)
+type <- get_protocol_type(metadata$protocol_code, auto_identifier = TRUE)
+```
+
+# Metadata {.unnumbered}
+
+```{r metadata-table}
+revs <- map_chr(
+  metadata[["reviewer"]],
+  \(x) x$name |> paste(collapse = " ")
+)
+fms <-  map_chr(
+  metadata[["file_manager"]],
+  \(x) x$name |> paste(collapse = " ")
+)
+tibble(
+  reviewers = paste(revs, collapse = ", "),
+  documentbeheerder = fms,
+  protocolcode = metadata[["protocol_code"]],
+  versienummer = metadata[["version_number"]],
+  taal = metadata[["language"]],
+  projectnaam = metadata[["project_name"]]
+) %>%
+  pander::pander(split.tables = Inf)
+rm(revs, fms)
+```
+
+```{r results="asis"}
+sprintf("Controleer [deze tabel](../%s.html){target=\"_blank\"} om te zien of een meer recente versie beschikbaar is.", type) |> cat() # nolint
+```
