@@ -1,0 +1,67 @@
+{
+  "description": "",
+  "title": "Bepaling van het doorzicht van de waterkolom in oppervlaktewater op basis van de Snellerdiepte.",
+  "upload_type": "publication",
+  "access_right": "open",
+  "license": "CC-BY 4.0",
+  "language": "nld",
+  "keywords": [
+    "Sneller",
+    "doorzicht",
+    "troebelheid",
+    "oppervlaktewater"
+  ],
+  "publisher": "Instituut voor Natuur- en Bosonderzoek (INBO)",
+  "contributors": [
+    {
+      "name": "Ryken, Els Ryken",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0009-0004-8895-4091",
+      "type": "contactperson"
+    },
+    {
+      "name": "Adolf, Janne",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0001-6064-9803",
+      "type": "other"
+    },
+    {
+      "name": "Wuyts, Karen",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0002-3371-6828",
+      "type": "other"
+    },
+    {
+      "name": "Lemmens, Pieter",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0002-3135-9724",
+      "type": "other"
+    },
+    {
+      "name": "Research Institute for Nature and Forest (INBO)",
+      "type": "rightsholder"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Ryken, Els Ryken",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0009-0004-8895-4091"
+    },
+    {
+      "name": "Provez, Lise",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0009-0001-4735-3271"
+    },
+    {
+      "name": "Stockmans, Wim",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0009-0009-1899-9653"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "inbo"
+    }
+  ]
+}
