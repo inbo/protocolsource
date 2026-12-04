@@ -37,7 +37,7 @@ reviewer:
   orcid: "0000-0001-6934-9241"
   affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
 protocol_code: "spp-003-nl"
-version_number: '2026.02'
+version_number: '2026.03'
 template_name: spp
 project_name: mnm
 community: inbo
