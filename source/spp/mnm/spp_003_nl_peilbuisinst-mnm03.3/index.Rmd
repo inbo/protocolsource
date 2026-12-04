@@ -71,6 +71,7 @@ file_manager:
   email: karen.wuyts@inbo.be
   orcid: "0000-0002-3371-6828"
   affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+doi: 10.5281/zenodo.24835728
 ---
 
 ```{=html}
