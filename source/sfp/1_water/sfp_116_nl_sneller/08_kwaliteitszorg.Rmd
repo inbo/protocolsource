@@ -8,3 +8,7 @@ Indien er niet aan bepaalde kwaliteitscriteria voldaan wordt, kan er eventueel v
 In dit onderdeel kunnen ook bepaalde interkalibratie-oefeningen vermeld worden, die bijvoorbeeld voorafgaand aan elk veldseizoen worden uitgevoerd door de gebruikers van het protocol. 
 -->
 ```
+
+De Sneller-buis dient steeds zuiver te zijn; de witte en zwarte markeringen mogen geen noemenswaardige verkleuring vertonen en moeten duidelijk begrensd zijn.
+De omgevingsfactoren die de Sneller-diepte mogelijk beïnvloeden worden op het staalnameformulier in het opmerkingenveld ingevuld.
+De opmerkingen worden in een databank bewaard.
