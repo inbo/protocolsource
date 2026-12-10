@@ -1,0 +1,44 @@
+{
+  "description": "",
+  "title": "DNA extractie uit plantenmateriaal met Qiagen Plant kit.",
+  "upload_type": "publication",
+  "access_right": "open",
+  "license": "CC-BY 4.0",
+  "language": "nld",
+  "keywords": [
+    "DNA extraction",
+    "plant",
+    "Qiagen Plant kit"
+  ],
+  "publisher": "Instituut voor Natuur- en Bosonderzoek (INBO)",
+  "contributors": [
+    {
+      "name": "Van Breusegem, An",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0002-7484-1342",
+      "type": "contactperson"
+    },
+    {
+      "name": "Danneels, Hanne",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0009-0005-8939-1523",
+      "type": "other"
+    },
+    {
+      "name": "Research Institute for Nature and Forest (INBO)",
+      "type": "rightsholder"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Van Breusegem, An",
+      "affiliation": "Research Institute for Nature and Forest (INBO)",
+      "orcid": "0000-0002-7484-1342"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "inbo"
+    }
+  ]
+}
