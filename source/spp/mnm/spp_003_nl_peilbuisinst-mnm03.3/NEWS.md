@@ -1,5 +1,9 @@
 # Wijzigingen t.o.v. vorige versies
 
+## [2026.04](../2026.04/index.html)
+
+-   ...
+
 ## [2026.03](../2026.03/index.html)
 
 -   Eerste versie van het protocol
