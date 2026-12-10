@@ -4,7 +4,7 @@ Voor uitgebreide handleidingen wordt verwezen naar de desbetreffende gebruikersh
 
 ## Voorbereiding
 
-\- Opladen toestellen
+\- Opladen toestellen en reserve batterijen
 
 \- Verzamelen materiaal
 
@@ -152,9 +152,9 @@ Deze instelling is belangrijk voor het connecteren met het totaalstation.
 
 *Trimble Access \> 3 horizontale streepjes bovenaan links \> Instellingen \> Verbindingen\> Radio instellingen*
 
-Radiokanaal:
+Radiokanaal: *(Dit kan je aflezen op het scherm van de totaal station)*
 
-Netwerk ID:
+Netwerk ID: *(Dit kan je aflezen op het scherm van de totaal station)*
 
 ### Project en job settings
 
@@ -171,7 +171,7 @@ Gebruik bij het aanmaken van een nieuwe job telkens het juiste [Sjabloon]. 
 Elke job wordt opgeslagen als een .job bestand in de juiste **\<project\>** map.
 Elke job heeft een \<Jobnaam\> Filesmap, die bestanden bevat zoals afbeeldingen of GNSS databestanden, die worden aangemaakt terwijl er aan de job wordt gewerkt.
 
-## Inmeten met GNSS
+## Punten inmeten met GNSS
 
 Bij aankomst op de meetlocatie:
 
@@ -285,8 +285,10 @@ Bij aankomst op de meetlocatie:
 
 7.  Positioneer de ontvanger op het volgende punt en herhaal bovenstaande stappen.
 
-## Inmeten met Totaalstation
+## Punten inmeten met Totaalstation
 
-## Uitzetten met GNSS
+## Punten uitzetten met GNSS
+
+## Punten uitzetten met Totaalstation
 
 ## Resultaten
