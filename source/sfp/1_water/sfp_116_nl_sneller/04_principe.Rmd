@@ -6,3 +6,6 @@ Korte omschrijving van de principes waarop het protocol gebaseerd is.
 Bijvoorbeeld het principe achter het nemen van mengmonsters, principe achter visueel inschatten van de bedekking van een plant, ...
 -->
 ```
+
+Gestandaardiseerde visuele veldmeting van de helderheid van de waterkolom door bepaling van de Sneller-diepte met behulp van een Sneller-buis.
+
