@@ -6,7 +6,7 @@
 
 **Sapropelium**: rottingsslib; afzetting van organisch sediment in anaerobe omstandigheden.
 
-**Sneller diepte**: diepte tot waarop de zwart-witte schijf visueel waarneembaar is in de Sneller-buis.
+**Sneller-diepte**: diepte tot waarop de zwart-witte schijf visueel waarneembaar is in de Sneller-buis.
 De Sneller-diepte geeft een indicatie van de helderheid en doorzichtbaarheid van de waterkolom.
 
 **Sneller-buis**: (zie Materiaal) is een ondoorzichtige, afgesloten PVC buis volledig gevuld met oppervlaktewater van het te onderzoeken waterlichaam waarin een zwart-witte schijf bevestigd aan een metalen staaf wordt neergelaten.
@@ -37,3 +37,15 @@ Probeer de doelstelling zo veel mogelijk generiek te beschrijven en vermijd proj
 Toepassingsgebied: bespreek hier onder welke condities het protocol kan gebruikt worden.
 -->
 ```
+
+De mate waarin zonlicht in de waterkolom kan doordringen is een belangrijk ecologisch gegeven.
+Dit wordt onder meer bepaald door de aard en concentratie van zwevende deeltjes in de waterkolom, waaronder fytoplankton, colloïden en opgeloste stoffen.
+Het verloop ervan in de tijd kan een aanwijzing zijn voor de mate van eutrofiëring, verzuring, verontreiniging, gewijzigde sedimentstabiliteit, etc.
+De diepte waarop straling doordringt in de waterkolom is van rechtstreeks belang voor de mogelijke ontwikkeling van wortelende submerse vegetatie en bepalend voor zowel de diepte tot waarop vegetatieontwikkeling mogelijk is (fotosynthese), als de samenstelling.
+De helderheid van de waterkolom is dynamisch en afhankelijk van verschillende in de tijd variërende factoren zoals onder andere weersomstandigheden en de fenologie van organismen.
+Ook kan de helderheid van de waterkolom door lokale omstandigheden in eenzelfde waterlichaam ruimtelijk variëren.
+
+In vergelijking met de Secchi-diepte (zie sfp 113) is de bepaling van de Sneller-diepte minder afhankelijk van de weersomstandigheden, de vegetatie ontwikkeling, stromingen in de waterkolom, het omwoelen van waterbodem en ijsvorming.
+
+De bepaling van de Sneller-diepte, is een beproefde, snelle en eenvoudige methode om de helderheid en de doorzichtigheid van de waterkolom in het veld te bepalen.
+De procedure kan worden toegepast op oppervlaktewater van ondiepe en diepe, stilstaande en (zwak) stromende waterlichamen.
