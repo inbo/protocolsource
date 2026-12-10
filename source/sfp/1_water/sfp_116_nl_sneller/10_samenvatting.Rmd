@@ -7,3 +7,8 @@ Gebruik eventueel een stroomschema indien dit het protocol kan verduidelijken.
 -->
 ```
 
+Met de Sneller-buis kan de helderheid en de doorzichtigheid van een oppervlaktewater worden bepaald.
+De eenvoudige werkwijze bestaat uit het vullen van de ondoorzichtige Sneller-buis met het te onderzoeken oppervlaktewater.
+Hierin wordt een schijf met wit-zwarte markeringen, bevestigd aan een metalen staaf, neergelaten.
+De diepte waarop de wit-zwarte markeringen niet meer te onderscheiden zijn van elkaar/ niet meer zichtbaar zijn, is de Sneller-diepte.
+Aan de hand van de Sneller-diepte kan de zichtdiepte van de waterkolom van een staalnamelocatie worden bepaald.
