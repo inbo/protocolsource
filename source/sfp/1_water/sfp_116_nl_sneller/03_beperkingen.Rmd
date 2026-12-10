@@ -7,3 +7,11 @@ Bespreek onder welke condities het protocol niet gebruikt kan worden of wanneer 
 Vermeld hier ook mogelijke interferenties, knelpunten, ...
 -->
 ```
+
+## Weersomstandigheden
+
+De meest voorkomende factoren die een meting beïnvloeden, zijn wisselende bewolking en verstoring van het wateroppervlak bovenaan de Sneller-buis door neerslag en wind.
+Wisselende bewolking vermindert de lichtinval, wat de Sneller-diepte verlaagt.
+Wind en neerslag veroorzaken daarnaast reflecties en rimpelingen, waardoor de exacte diepte moeilijk te bepalen is.
+Noteer daarom altijd de weersomstandigheden tijdens de meting.
+
