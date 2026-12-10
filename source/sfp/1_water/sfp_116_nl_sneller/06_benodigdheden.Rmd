@@ -8,6 +8,9 @@ Opsomming van de apparatuur die nodig is en verwijzingen naar de `sip`'s (Standa
 Indien geen specifiek `sip`'s voorhanden, illustreer de toegelaten apparatuur met foto's, geef het exacte type apparatuur mee, ...
 -->
 ```
+
+Niet van toepassing
+
 ## Materiaal
 
 ```{=html}
@@ -17,6 +20,23 @@ Duidelijk aangeven welke materialen toelaatbaar zijn, welke volumes, afmetingen,
 Vermeld bijvoorbeeld niet staalnamepotje, maar wel: vierkant flesje, volume 250 ml, gegradueerd, vervaardigd uit `PE`, met afsluitbare deksel uit `PP`.
 -->
 ```
+
+### Sneller-buis
+
+Een Sneller-buis bestaat uit twee delen <!-- (zie figuur ?) --> .
+Het eerste deel is een ondoorzichtige PVC-buis van 60 cm lang met een diameter van 6 cm, afgesloten aan één zijde met een PVC-plaatje.
+Het tweede deel bestaat uit een schijf met een diameter van 6 cm (die past in de buis) waarop een wit-zwarte markering wordt aangebracht, die bevestigd is aan een metalen staaf met centimeteraanduiding.
+
+<!-- (figuur toevoegen) -->
+
+### Vouwmeter
+
+De vouwmeter wordt gebruikt om de Sneller-diepte te meten op de metalen staaf met centimeteraanduiding.
+
+### Maatbeker
+
+De maatbeker wordt gebruikt om de Sneller-buis te vullen tot aan de bovenrand.
+
 ## Reagentia en oplossingen (indien van toepassing)
 
 ```{=html}
