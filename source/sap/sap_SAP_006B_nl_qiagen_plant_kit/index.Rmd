@@ -26,7 +26,7 @@ keywords: ['DNA extraction','plant','Qiagen Plant kit']
 language: nl
 lang: nl-BE
 date: "`r Sys.Date()`"
-protocol_code: sap-SAP-006B-nl
+protocol_code: sap-006B-nl
 version_number: "2026.04"
 template_name: sap
 community: "inbo"
@@ -59,6 +59,7 @@ Niet alle onderdelen zijn altijd van toepassing.
 Laat in die gevallen de titels staan en vermeld expliciet "niet van toepassing".
 -->
 ```
+
 ```{r setup, include=FALSE}
 library(knitr)
 opts_chunk$set(
@@ -107,3 +108,4 @@ rm(revs, fms)
 ```{r results="asis"}
 sprintf("Controleer [deze tabel](../%s.html){target=\"_blank\"} om te zien of een meer recente versie beschikbaar is.", type) |> cat() # nolint
 ```
+
