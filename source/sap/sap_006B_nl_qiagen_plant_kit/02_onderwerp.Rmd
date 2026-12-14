@@ -20,7 +20,13 @@ The extracted DNA is suited for uses such as PCR amplification, sequencing and e
 
 ## Toepassingsgebied
 
+Deze procedure beschrijft het proces dat dient gevolgd te worden voor het extraheren van DNA uit plantaardig materiaal (zoals bladweefsel, cambium) met behulp van kolomfiltratie.
+De extractie kan enkel uitgevoerd worden op gedroogd plantaardig materiaal (vriesdrogen, drogen met silicagel, luchtdrogen).
+
 ## Werkgebied
+
+Het werkgebied geldt voor universeel genomisch DNA van plantenmateriaal.
+De grootte van het DNA isolaat schommelt in praktijk tussen 20 en 40 kbp en is geschikt voor PCR amplificaties, sequencing en enzymrestricties.
 
 ## Methodekarakteristieken
 
@@ -29,4 +35,3 @@ De prestatiekenmerken zijn terug te vinden in document ["Prestatiekenmerken"](ht
 ## Beperkingen tot de matrix
 
 ## Definities en afkortingen
-
