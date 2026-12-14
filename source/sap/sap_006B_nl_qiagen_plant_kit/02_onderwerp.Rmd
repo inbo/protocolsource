@@ -1,0 +1,32 @@
+# Nederlandstalige samenvatting
+
+Deze SAP beschrijft de DNA-extractie uit gedroogd plantaardig materiaal (bladeren, naalden, cambium…) met de DNeasy Plant Mini Kit (Qiagen) en kolomscheiding via centrifugatie.
+Jong bladmateriaal bevat minder secundaire metabolieten die de DNA-extractie kunnen verstoren dan oud bladmateriaal.
+Vandaar gebeurt de DNA-extractie bij voorkeur op jong bladmateriaal.
+Het verkregen DNA isolaat is geschikt voor PCR-amplificaties, sequencing en enzymrestricties.
+
+# Engelstalige samenvatting
+
+This SAP describes the DNA extraction from dried plant material (leaves, needles, cambium, etc.) using the DNeasy Plant Mini Kit (Qiagen) and column separation via centrifugation.
+Young leaf material contains fewer secondary metabolites that can interfere with DNA extraction compared to older leaf material.
+Therefore, DNA extraction is preferably performed on young leaf material.
+The extracted DNA is suited for uses such as PCR amplification, sequencing and enzyme restriction assays.
+
+# Onderwerp
+
+<!-- description: start -->
+
+<!-- description: end -->
+
+## Toepassingsgebied
+
+## Werkgebied
+
+## Methodekarakteristieken
+
+De prestatiekenmerken zijn terug te vinden in document ["Prestatiekenmerken"](https://docs.google.com/spreadsheets/d/1U605Tg2zzHk1eyXHW0TB4TgN7-E39xExspJaBkyKkYk/edit?usp=sharing) en worden bepaald volgens de procedure ["Implementatie Kwantitatieve Methoden"](https://docs.google.com/document/d/1f7QLhBUvL7zUjB1FpjzG9qK3EWKHKfCgKtxEsigTKNA/edit).
+
+## Beperkingen tot de matrix
+
+## Definities en afkortingen
+
