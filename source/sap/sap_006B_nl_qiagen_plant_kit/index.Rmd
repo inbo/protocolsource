@@ -26,7 +26,7 @@ keywords: ['DNA extraction','plant','Qiagen Plant kit']
 language: nl
 lang: nl-BE
 date: "`r Sys.Date()`"
-protocol_code: sap-006B-nl
+protocol_code: sap-006b-nl
 version_number: "2026.04"
 template_name: sap
 community: "inbo"
