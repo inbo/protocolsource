@@ -285,7 +285,146 @@ Bij aankomst op de meetlocatie:
 
 7.  Positioneer de ontvanger op het volgende punt en herhaal bovenstaande stappen.
 
-## Punten inmeten met Totaalstation
+## Punten inmeten met totaalstation: vrije standplaats
+
+Bij aankomst op de meetlocatie:
+
+1.  Kies een positie voor het totaalstation en hou rekening met het volgende:
+
+    - Zorg ervoor dat je vanuit deze positie zicht hebt op alle punten die je wilt opmeten.
+
+    - Zorg ervoor dat je vanuit deze positie zicht hebt op 2 plekken met open vegetatie, waar je je oriëntatiepunten kunt opmeten met RTK GNSS. Bij het kiezen van je twee in te meten oriëntatiepunten zorg je ervoor dat de hoek tussen de twee punten en het totaalstation \>30° en \<180°.
+      Ook overlapt dit best het terrein waar je objecten zal meten.
+      De afstand tussen de oriëntatiepunten en het totaalstation zijn verder dan het in te meten object.
+
+2.  Zet het totaalstation op
+
+    - Zorg ervoor dat het totaalstation stabiel kan staan, met de poten in de grond aangedrukt.
+      De poten moeten voldoende wijd opengezet worden.
+
+    - Zorg ervoor dat de lens van het totaalstation op ooghoogte komt van de gebruiker.
+
+    - Zet het totaalstation ongeveer waterpas door de lengte van de benen aan te passen.
+      Daarna kun je dit gaan verfijnen met de 3 voetschroeven onderaan het toestel.
+
+3.  Start je materiaal op:
+
+    - Start de Trimble TSC5 Veldboek (controller) met opzet-stuk voor radioverbindingen en radio-antenne op.
+
+    - Steek de batterij in de GNSS SP100 antenna en start het toestel op.
+
+    - Steek de batterij in het totaalstation en start het toestel op.
+
+4.  Bevestig het prisma mét tussenstuk voor meetstok (prisma adapter) op de Telescopic Range Pole en bevestig daarna de GNSS SP100 antenna bovenop het prisma.
+    \
+    De afstand van onderkant van het tussenstuk tot het middelpunt van de prisma is 13.5 cm, waardoor de afstand die je afleest op de meetstok overeenkomt met de hoogte van het middelpunt van de prisma.
+    \
+    De hoogte van de GPS is dan 0.034m hoger: de offset prisma-antenne (dit is de afstand tussen de referetie: onderkant v/d GNSS antenne en het middelpunt van het prisma en hangt af van welke prisma gebruikt wordt. Als het juiste prisma geselecteerd is zal de software dit automatisch in rekening brengen).
+
+    Controleer:
+
+    - Of de punt van de telescopic range pole goed vasthangt (kan losgeschroefd worden en los komen te zitten door trillingen etc.)
+
+    - Of de totale lengte van de punt van de range pole tot het centrum van het prisma overeenkomt met de lengte op de markeringen.
+      Voor het gemak zetten we de range pole meestal op **2m**.
+
+5.  Stel je job in
+
+    Op de controller open je de software 'Trimble Access'.
+
+    Kies het gepaste project en open daarna de gepaste job.
+    Zie vorig hoofdstuk voor een leidraad rond het aanmaken van projecten en jobs.
+
+6.  Start Meten
+
+    - Klik rechtsonder in het scherm op 'Meet', of klik op de 3 horizontale streepjes (menu) linksboven en klik op 'Meten'.
+
+    - Selecteer de gepaste Meet-Methode, we kiezen hier voor "**IS Rover**".
+      IS staat voor Integrated Surveying, waarbij we een integratie doen van zowel RTK GNSS meten als conventioneel meten.
+
+    - Selecteer **Vrije standplaats**.
+
+      ![Meetmethode \> IS Rover \> Vrije Standplaats](images/Screenshot_20261130-102310.png)
+
+    - De controller zal de verbinding met het totaalstation (via radio) en de GNSS antenne (via bluetooth) opstarten.
+      (Als dit niet lukt is het verkeerde radiokanaal geselecteerd: lees het juiste kanaal af van het scherm van het totaalstation en pas dit aan in de instellling verbindingen\>Radio instellingen)
+
+    - Vervolgens verschijnt het scherm **Elektronisch niveau**.
+      Je zal de total station moeten nivelleren totdat het bolletje in het midden staat en groen kleurt (waterpas zetten) → Hiervoor gebruik je de 3 voetschroeven (onderaan total station).
+      → Als dit gelukt is druk je op **Accept.**
+
+      ![](images/Screenshot_20261130-102500.png)
+
+    - Pagina correcties → gewoon **Accept** drukken.
+
+7.  Vrije standplaats: setup
+
+    Nu willen we de positie van het totaalstation in de ruimte gaan bepalen en opslaan.
+    Daarvoor maken we gebruik van het menu 'vrije standplaats': we meten 2 oriëntatiepunten in met RTK GNSS en aan de hand daarvan berekent de software de positie van het totaalstation in Lambert72 coordinaten.
+
+    1.  definieer de instrument punt naam (geef een naam aan de positie van het totaalstation).
+        Meestal STAT01 of dergelijke.
+        Vul 1.00m in bij Instrument hoogte en vink 'bereken grondslag hoogte' aan.
+        Klik op Accept.\
+        ![Instrument punt naam](images/Screenshot_20261130-102557.png)
+
+    2.  Vrije standplaats - Punt 1 Kijker
+
+        Definieer de naam van het eerste oriëntatiepunt.
+        Bv Orie1 of STAT01_Ori01.
+        \
+        Bij methode: selecteer Hoeken en afstand\
+        Bij Prisma hoogte: vul de juiste hoogte in, af te lezen van de Telescopische meetstok.
+
+        ![Vrije standplaats - ori 1](images/Screenshot_20261130-102807.png)
+
+        - Ga op een open plek staan waar de GPS voldoende ontvangst heeft.
+          (Door rechts bovenaan op het vak met "HH en VH" te klikken wissel je tussen conventionele meting en RTK GNSS meting en kun je de nauwkeurigheid van de gps zien. ) Check ook of je IMU gekalibreerd is (rood of groen vinkje naast het GPS symbool.
+
+        - Zorg dat je terug in de totaalstation functie zit, richt het totaalstation naar de prisma tot de controller bevestigd dat het doel (de prisma) zichtbaar is.
+          Je zal dit zien door een volle lijn en een slotje bij het prisma bovenaan:
+
+          ![prisma locked](images/Screenshot_20261130-103854-2.png)
+
+        Je krijgt een popup dat het punt niet bestaat en dat je het eerst moet inmeten met GPS, klik op 'Ja'.\
+        Je krijgt daarna nog een popup met een waarschuwing: bij gecombineerde metingen met totaalstation en GPS dien je de meetstok àltijd te nivelleren (recht houden).
+        Klik op OK.\
+        ![Punt niet aanwezig. Meten met GNSS?](images/Screenshot_20261130-113421.png){width="198"}
+        ![nivelleer de meetstok voor conventionele waarnemingen](images/Screenshot_20261130-113426.png){width="197"}
+
+        Eerst wordt het oriepunt ingemeten met GNSS zoals gewoonlijk: 5 epochs lang.
+        Vervolgens gebeurt ook de meting tussen het totaalstation en het prisma.
+        Blijf dus lang genoeg stabiel staan tot je zeker bent dat **beide** metingen opgeslaan zijn.
+
+    3.  Vrije standplaats - Punt 2 Kijker
+
+        Wandel naar het volgende orientatiepunt.
+
+        Definieer de naam van het tweede oriëntatiepunt.
+        Bv Orie2 of STAT01_Ori02.
+        \
+        Bij methode: selecteer Hoeken en afstand\
+        Bij Prisma hoogte: vul de juiste hoogte in, af te lezen van de Telescopische meetstok.
+
+        Volg dezelfde stappen als bij het eerste.
+
+    4.  Nadat orie 2 is opgeslaan verschijnt het scherm **Vrije standplaats - residuen**.
+        Indien de nauwkeurigheid oké is klik je op Result.
+        en Opslaan.
+        Nu is je station opgezet en ben je klaar om te gaan meten
+
+8.  **Positioneer de punt van de range pole op het op te meten object en meet**:
+
+    Het menu rechts in het scherm toont je de gegevens van je eerstvolgende in te meten locatie.
+
+    - Punt naam: Kies een gepaste naam voor je punt.
+      Dit moet een unieke waarde zijn binnen je job.
+
+    - Code: Kies een gepaste code voor je punt, of laat leeg.
+      Dit kan je zien als een code voor een categorie/soort waaronder je meetpunt valt.
+      Meerdere ingemeten punten kunnen dezelfde code krijgen.
+
+9.  
 
 ## Punten uitzetten met GNSS
 
