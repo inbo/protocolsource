@@ -1,3 +1,10 @@
+### First version of protocol: spp-003-nl
+
+- Title: Plaatsen van een peilbuis-piëzometer in steekproefeenheden van het meetnet eutrofiëring via het grondwater (GW_03.3) van de Meetnetten Natuurlijk Milieu
+- Published on: 2026-12-04
+- Version number: 2026.03
+- Link to this version: [spp-003-nl version 2026.03](2026.03/index.html)
+
 ### First version of protocol: sfp-101-nl
 
 - Title: Veldstaalnameprotocol quickscan knijtenlarven
