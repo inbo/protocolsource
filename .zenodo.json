@@ -262,6 +262,37 @@
       "email": "merlijn.jocque@inbo.be",
       "orcid": "0000-0002-7196-7476",
       "affiliation": "Instituut voor Natuur- en Bosonderzoek (INBO)"
+    },
+    {
+      "name": {
+        "given": "Karen",
+        "family": "Wuyts"
+      },
+      "type": "Researcher",
+      "email": "karen.wuyts@inbo.be",
+      "orcid": "0000-0002-3371-6828",
+      "affiliation": "Instituut voor Natuur- en Bosonderzoek (INBO)",
+      "corresponding": true
+    },
+    {
+      "name": {
+        "given": "Tom",
+        "family": "De Dobbelaer"
+      },
+      "type": "Researcher",
+      "email": "tom.dedobbelaer@inbo.be",
+      "orcid": "0000-0001-7636-997X",
+      "affiliation": "Instituut voor Natuur- en Bosonderzoek (INBO)"
+    },
+    {
+      "name": {
+        "given": "Falk",
+        "family": "Mielke"
+      },
+      "type": "Researcher",
+      "email": "falk.mielke@inbo.be",
+      "orcid": "0000-0003-3229-0981",
+      "affiliation": "Instituut voor Natuur- en Bosonderzoek (INBO)"
     }
   ]
 }
