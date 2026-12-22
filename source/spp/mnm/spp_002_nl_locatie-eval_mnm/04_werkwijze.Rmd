@@ -21,19 +21,19 @@ Via GIS-applicaties (vb. QGIS en QField) worden ze gevisualiseerd aangeboden voo
 
 De evaluatie van een terrestrische steekproefeenheid gebeurt eerst door een desktopscreening (zie \@ref(desktop)):
 
-- Indien uit de desktopscreening blijkt dat het doeltype van een steekproefeenheid en zijn vervangeenheden er niet aanwezig kan zijn, dient de steekproefeenheid te worden verwijderd uit de steekproef.
+- Indien uit de desktopscreening blijkt dat het doeltype van een steekproefeenheid en zijn vervangeenheden er niet aanwezig kan zijn, dient dit aangeduid te worden zodat de steekproefeenheid kan worden verwijderd uit de steekproef.
 
-- Indien een steekproefeenheid of zijn vervangeenheden het doeltype kan bevatten op basis van de visuele controle, wordt de steekproefeenheid bezocht om ter plekke te beoordelen of het aanwezige type (habitat(sub)type of rbb) overeenkomt met het doeltype waarvoor de steekproefeenheid werd getrokken (zie \@ref(terplekke)).
+- Indien een steekproefeenheid of zijn vervangeenheden het doeltype wel kan bevatten op basis van de visuele controle, wordt de steekproefeenheid bezocht om ter plekke te beoordelen of het aanwezige type (habitat(sub)type of rbb) overeenkomt met het doeltype waarvoor de steekproefeenheid werd getrokken (zie \@ref(terplekke)).
 
   - Als het actuele habitat(sub)type of rbb ter plekke overeenkomt met het beoogde doeltype waarvoor de steekproefeenheid werd getrokken, wordt aansluitend een celkartering uitgevoerd (zie \@ref(celkartering)).
 
-  - Als het niet overeenkomt met het doeltype, wordt aansluitend gezocht naar een vervanging door een geschikte rastercel in dezelfde polygoon (zie \@ref(lokalevervanging)).
+  - Als het actuele type niet overeenkomt met het doeltype, wordt aansluitend gezocht naar een vervanging door een geschikte rastercel in dezelfde polygoon (zie \@ref(lokalevervanging)).
 
     - Indien een geschikte rastercel gevonden wordt, zal deze de originele steekproefeenheid vervangen (maar beide GRTS-rangnummers worden behouden in de databank). Aansluitend wordt een celkartering uitgevoerd in de vervangcel
-    - Indien geen geschikte vervangcel gevonden wordt, is geen lokale vervanging mogelijk en wordt de steekproefeenheid verwijderd uit de steekproef.
+    - Indien geen geschikte vervangcel gevonden wordt, is geen lokale vervanging mogelijk en wordt de steekproefeenheid op een later moment / als gevolg hiervan verwijderd uit de steekproef.
 
 In de eerste twee stappen wordt beoordeeld of het doeltype kan aanwezig zijn en ter plekke actueel aanwezig is in het celmidden of ergens in de cel van de steekproefeenheid.
-Doeltypes die *ergens* in de cel dienen voor te komen, zijn:
+Doeltypes die *ergens* in de cel dienen voor te komen (i.e., cellgekoppelde types), zijn:
 
 - habitattypes: 1320, 2150, 6210_sk, 6430_bz en 7150
 - rbb‐types: brem‐ en gaspeldoornstruweel (rbbsg) en doornstruweel (rbbsp).
@@ -42,19 +42,19 @@ Alle andere terrestrische doeltypes (met uitzondering van habitattype 7220) dien
 Voor de kalktufbronnen (habitattype 7220) is de populatie‐eenheid de volledige habitatvlek (met variabele, doorgaans beperkte oppervlakte), geïdentificeerd met een punt gekoppeld aan de vlek.
 De evaluatie van dit doeltype gebeurt dus niet op niveau van rastercellen maar de hele vlek en valt dus buiten het bestek van voorliggend protocol.
 
-**Let op**: een steekproefeenheid kan voor meer dan één doeltype zijn getrokken.
-Dit is het gevolg van het feit dat een polygoon in de Habitatkaart, waarop de waarden van de rastercellen zijn gebaseerd, meer dan één type (habitat of rbb) kan bevatten, in relatieve verhoudingen zoals weergegeven met de zogenaamde phab-waarden.
-In het celmidden zal er echter in realiteit normaliter maar één type voorkomen en dus sluiten types die celmiddengebaseerd zijn elkaar uit.
-Wel kan een steekproefeenheid meerdere celgebaseerde types bevatten, al dan niet in combinatie met een celmiddengebaseerd type.
-Check dus bij de evaluatie van een terrestrische steekproefeenheid of je deze procedure moet doorlopen voor meer dan één doeltype binnen hetzelfde jaar, dan kan je het werk hiervoor combineren in één procedure.
+**Let op**: een steekproefeenheid en dus rastercel kan voor meer dan één doeltype zijn getrokken.
+Dit is het gevolg van het feit dat een polygoon in de Habitatkaart, waarop de waarden van de rastercellen zijn gebaseerd, meer dan één type (habitat of rbb) kan bevatten, in relatieve verhoudingen zoals weergegeven met de phab-waarden.
+In het celmidden zal er echter in realiteit normaliter maar één type voorkomen en dus sluiten types die celmiddengekoppeld zijn elkaar uit.
+Wel kan een steekproefeenheid meerdere celgekoppelde types bevatten, al dan niet in combinatie met een celmiddengekoppeld type.
+Check dus bij de evaluatie van een terrestrische steekproefeenheid of je deze procedure moet doorlopen voor meer dan één celgekoppeld doeltype binnen hetzelfde jaar, dan kan je het werk hiervoor combineren in één procedure.
 
 ## Desktopscreening van steekproefeenheden en zijn vervangeenheden {#desktop}
 
 Om grote, duidelijke fouten in de steekproef op te sporen, dient een steekproefeenheid en zijn steekproefeenheden onderworpen te worden aan een eerste visuele screening.
 Hiervoor dient de rastercel van de steekproefeenheid ruimtelijk gevisualiseerd te worden (vb. in QGIS) in combinatie met een aantal GIS-lagen in de meest recente versie, zoals orthofoto's (zomer- en winteropnames), de Habitatkaart, de Watervlakkenlaag en het Digitaal Hoogtemodel Vlaanderen.
-Toets visueel af of de rastercel van de steekproefeenheid het doeltype kan bevatten zoals vermeld in databank.
-Voorbeelden van fouten die hiermee kunnen worden opgespoord zijn: recent verdwenen habitat door ruimtebeslag, recent gewijzigd habitat door beheer, open doelhabitat gelegen in boshabitat of omgekeerd en rastercellen van celmiddengebaseerde types die slechts in een klein hoekpunt overlappen met een polygoon van het doelhabitat.
-Duid aan in de databank met steekproefeenheden of de steekproefeenheid volgens deze screening wel of niet tot het doeltype kan behoren.
+Toets visueel af of de rastercel van de steekproefeenheid het doeltype kan bevatten zoals vermeld in databank met steekproefeenheden.
+Voorbeelden van fouten die hiermee kunnen worden opgespoord zijn: recent verdwenen habitat door ruimtebeslag, recent gewijzigd habitat door beheer, open doelhabitat gelegen in boshabitat of omgekeerd en rastercellen van celmiddengekoppelde types die slechts in een klein hoekpunt overlappen met een polygoon van het doelhabitat.
+Duid aan in de databank of de steekproefeenheid volgens deze screening wel of niet tot het doeltype kan behoren.
 Als het er niet toe kan behoren, controleer de vervangeenheden.
 Het resultaat van de screening wordt gebruikt om de steekproef bij te werken: indien de steekproefeenheid en zijn vervangeenheden **overduidelijk** niet tot het doeltype kunnen behoren, wordt het verwijderd uit de steekproef.
 Indien er geen duidelijke visuele aanwijzingen zijn dat het doeltype er niet kan aanwezig zijn, wordt de steekproefeenheid in een volgende stap beoordeeld op de aanwezigheid van het doeltype ter plekke.
@@ -95,25 +95,23 @@ Dit kan eenvoudig door het celmidden te benaderen vanuit het zuidoosten, indien 
 
 ### Evalueer of het doeltype aanwezig is {#doeltype}
 
-De GIS-applicatie geeft aan welk doeltype op een steekproefeenheid aanwezig zou moeten zijn en indien van toepassing de laatste keer dat het type werd bepaald in het veld.
+De GIS-applicatie geeft aan welk doeltype(s) op een steekproefeenheid aanwezig zou moeten zijn en indien van toepassing de laatste keer dat het type werd bepaald in het veld.
 De wijze waarop het wordt geëvalueerd is afhankelijk van het doeltype:
 
-- voor de evaluatie van de aanwezigheid van habitat(sub)types 1320, 2150, 6210_sk, 6430_bz en 7150 en de rbb‐types brem‐ en gaspeldoornstruweel (rbbsg) en doornstruweel (rbbsp) is het voldoende dat het doeltype ergens in de 32 m x 32 m rastercel aanwezig is.
-- voor alle andere terrestrische types (behalve 7220) dient het doeltype aanwezig te zijn in het midden van de rastercel.
+- voor de evaluatie van de aanwezigheid van de cellgekoppelde types (habitat(sub)types 1320, 2150, 6210_sk, 6430_bz en 7150 en de rbb‐types brem‐ en gaspeldoornstruweel (rbbsg) en doornstruweel (rbbsp)) is het voldoende dat het doeltype ergens in de 32 m x 32 m rastercel aanwezig is.
+- voor alle andere terrestrische types (behalve 7220) dient het doeltype aanwezig te zijn in het midden van de rastercel (cellmiddengekoppelde types).
 
-De bepaling van het aanwezige habitat(sub)type of rbb gebeurt met behulp van de [veldsleutels](https://www.vlaanderen.be/inbo/de-biologische-waarderingskaart/bwk-handleiding-veldsleutels/).
-Het doeltype moet op minstens 9 m^2^ aanwezig zijn binnen de rastercel.
 
 Door veranderingen op het terrein, onnauwkeurigheden in de afbakening van de types of het voorkomen van complexen in de karteringen kan het in de praktijk voorkomende type afwijken van het type op de Habitatkaart.
-Bijgevolg dienen we steeds het type te bepalen met behulp van de veldsleutels.
-Het schaalniveau waarop de sleutel dient toegepast te worden, is niet dat van het celmidden, maar deze van de min of meer homogene vegetatievlek waarin het celmidden zich bevindt.
-Om de finale beslissing te maken of het punt wordt meegenomen in de steekproef, wordt een denkbeeldig 3 m x 3 m-vlak beoordeeld.
-In het geval de locatie-evaluatie moet worden uitgevoerd niet enkel voor de MNM maar ook voor een LSVI-bepaling (steekproef) dient dient het het 3 m bij 3 m vlak ten noordwesten van het celmidden beoordeeld te worden.
+Bijgevolg dienen we steeds het aanwezige habitat(sub)type of rbb te bepalen met behulp van de [veldsleutels](https://www.vlaanderen.be/inbo/de-biologische-waarderingskaart/bwk-handleiding-veldsleutels/).
+Het schaalniveau waarop de sleutel dient toegepast te worden, is niet dat van het celmidden, maar deze van de min of meer homogene vegetatievlek waarin het celmidden zich bevindt. Het doeltype moet hierbij op minstens 9 m^2^ aanwezig zijn binnen de rastercel.
+Om de finale beslissing te maken of het punt wordt meegenomen in de steekproef, wordt dus een denkbeeldig 3 m bij 3 m-vlak beoordeeld.
+In het geval de locatie-evaluatie moet worden uitgevoerd niet enkel voor de MNM maar ook voor een LSVI-bepaling (steekproef) dient het 3 m bij 3 m vlak ten noordwesten van het celmidden beoordeeld te worden.
 
 **Onderstaande beslisregels worden gehanteerd voor het bepalen of de steekproefeenheid geschikt is.**
 
-- Voor de celmiddengebaseerde types: het celmidden van de rastercel maakt deel uit van een homogene, grotere, aaneengesloten vegetatievlek van het doeltype (minimum 9 m^2^).
-- Voor de celgebaseerde types: de rastercel bevat de minimumoppervlakte van het doeltype.
+- Voor de celmiddengekoppelde types: het celmidden van de rastercel maakt deel uit van een homogene, grotere, aaneengesloten vegetatievlek van het doeltype (minimum 9 m^2^).
+- Voor de celgekoppelde types: de rastercel bevat de minimumoppervlakte van het doeltype.
 
 Geef in de GIS-applicatie de volgende gegevens in:
 
@@ -180,7 +178,7 @@ Gebruik eventueel 4 bamboestokken om de hoekpunten te markeren
 ### Beoordeel het gebied binnen de rastercel en markeer de celkarteringspolygoon
 
 Voer de celkartering uit: teken in de GIS-applicatie met behulp van de RTK-GPS-ontvanger de grenzen van de gebieden in de rastercel waar het doeltype actueel aanwezig is.
-Dit kan door de rastercel systematisch te doorlopen (vermijd de zone van het permanent kwadraat) of aan de rand van de rastercel voor zover de gevoeligheid van de vegetatie dit toelaat.
+Dit kan door de rastercel systematisch te doorlopen (vermijd de zone van het permanent kwadraat van het meetnet biotische habitatkwaliteit) of aan de rand van de rastercel voor zover de gevoeligheid van de vegetatie dit toelaat.
 Vermijd onnodige verplaatsingen om vertrappeling van de vegetatie te minimaliseren.
 Noteer in de GIS-app de nauwkeurigheid van de RTK-GPS-ontvanger tijdens de celkartering.\
 Als de rastercel wordt doorsneden door een beek of gracht, duid deze hindernissen dan aan in de GIS-app.
