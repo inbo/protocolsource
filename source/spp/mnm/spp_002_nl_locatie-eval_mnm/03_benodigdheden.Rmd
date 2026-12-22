@@ -3,7 +3,7 @@
 Naast de benodigdheden vermeld in [sfp-001-nl 2023.01](https://inbo.github.io/protocols/2023.01/index.html), namelijk:
 
 - een RTK-GPS-ontvanger
-- een laptop, smartphone of veldtablet met de te evalueren steekproefeenheden, de vervangcellen en ondersteunende kaartlagen in een GIS-omgeving,
+- een laptop, smartphone of veldtablet met GIS-applicatie waarmee de locatie en de informatie van de te evalueren steekproefeenheden, de vervangcellen te raadplegen zijn, en voorzien van ondersteunende kaartlagen,
 
 dien je op terrein te beschikken over:
 
@@ -17,7 +17,7 @@ dien je op terrein te beschikken over:
 - aangepaste kledij (vb. (lies)laarzen) en persoonlijke beschermingsmiddelen (vb. tekenwerende broek en hemd, zonnecrème, pet)
 - je legitimatiekaart
 - telefoonnummer van de meetnetverantwoordelijke of projectcoördinator
-- telefoonnummer van de boswachter
+- telefoonnummer van de boswachter, conservator of eigenaar
 - sleutels voor toegang.
 
 De volgende materialen kunnen helpen bij het uitvoeren van het protocol:
