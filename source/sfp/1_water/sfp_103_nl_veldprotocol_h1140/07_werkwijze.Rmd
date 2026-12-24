@@ -28,7 +28,11 @@ Er wordt naar de vooraf bepaalde locatie gegaan.
 Indien het een strand met golfbrekers betreft dan wordt in het midden tussen 2 golfbrekers een transect uitgevoerd, of ver genoeg verwijderd (minimum 50 meter) van een golfbreker (indien er slechts 1 aanwezig is).
 Zorg ervoor dat het transect loodrecht op de kust (en dus ook de golfslag) ligt.
 Begin op het moment van hoogwater aan de hoogwaterlijn (brandingszone).
-Elk half uur wordt er een nieuw punt bemonsterd langs de terugtrekkende zee tot op het moment van laagwater.
+Elk half uur wordt er een nieuw punt bemonsterd langs de terugtrekkende zee tot op het moment van laagwater (Zie \@ref(fig:Figuur3)).
+
+```{r Figuur3, fig.cap="Overzicht staalnamepunten per strandlocatie."}
+knitr::include_graphics("./media/Figuur H1140.jpg")
+```
 
 #### Inmeten staalnamepunt
 
@@ -41,11 +45,25 @@ Aan de hand van de stokken kan het afgelegde traject beter gevisualiseerd worden
 Per staalnamepunt worden 2 stalen (replicaten) genomen, label ze als \_A en \_B.
 Steek de boxcore in het zand (zo diep als comfortabel mogelijk is).
 De boxcore een beetje heen en weer wiegen bij het duwen helpt.
-Neem een foto van de boxcore (waarop omliggende strand zichtbaar is) en voer dit in in de Appsheet.
+Neem een foto van de boxcore (waarop het omliggende strand zichtbaar is) en voer dit in in de Appsheet.
 Per staalnamepunt heb je zo 2 foto's van de boxcore waarop het sediment te zien is.
 Noteer de hoogte (vanaf de rand tot de bodem) tot waar de boxcore uitsteekt (in de Appsheet).
+Vul de zeef met de inhoud van de boxcore (Zie \@ref(fig:Figuur4)).
+
+Zeef het zand uit de zeef met zeewater (in de brandingszone) tot er alleen nog schelpfragmenten en biota overblijven (deze kunnen te klein zijn om met het blote oog te spotten; zie \@ref(fig:Figuur5)).
+Vul de 2L-pot met de inhoud van de zeef.
+
+```{r Figuur4, fig.cap="Methodiek zeef vullen met inhoud boxcore."}
+knitr::include_graphics("./media/Methode_boxcore.jpg")
+```
+
+```{r Figuur5, fig.cap="Methodiek zeven van zand in brandingszone."}
+knitr::include_graphics("./media/Methode_zeef.jpg")
+```
+
+Uiteindelijk bekom je dus 2 gevulde 2L-potten voor het staalnamepunt, 1 voor elke boxcore.
 Fixeer de stalen met F-solv; gebruik hiervoor handschoenen.
-Vul de potten zodat ze volledig ondergedompeld zijn in de vloeistof (vuistregel = 1 eenheid staal + 1 eenheid F-solv per pot).
+Vul de potten zodat het bemonsterde materiaal volledig ondergedompeld zijn in de vloeistof (vuistregel = 1 eenheid staal + 1 eenheid F-solv per pot).
 Schud en keer de potten zodat de vloeistof in het volledige staal gemengd is.
 
 Indien de zeef verstopt raakt met schelpfragmenten kan het zeven moeizamer gaan.
@@ -62,17 +80,17 @@ Haal ze er met een zijwaartse beweging uit (zodat het staal er niet uit valt), e
 Gebruik hiervoor de multimeter.
 Vul de emmer met zeewater en laat hierin de 2 meetsondes liggen.
 Wacht enkele minuten tot de meting uitgevoerd is en de waarden stabiel zijn.
-Noteer de saliniteit (sal), zuurstof (% O2) en conductiviteit (µS/cm) in het notitieboekje onder de juiste staalnamecode.
+Noteer de saliniteit (sal), zuurstof (% O2-verzadiging) en conductiviteit (µS/cm) in het notitieboekje/Appsheet onder de juiste staalnamecode.
 
 ### In het veld (deel 2)
 
-Nadat er tot aan de laagwaterlijn bemonsterd is wordt een transecttelling van schelpkokerwormkokertjes uitgevoerd ter hoogte van de laagwaterlijn.
+Nadat er tot aan de laagwaterlijn bemonsterd is wordt een transect-telling van schelpkokerwormkokertjes uitgevoerd ter hoogte van de laagwaterlijn.
 
 #### Schelpkokerwormtelling
 
 Over een afstand van 100 meter wordt het strand afgelopen ongeveer 10 meter boven de laagwaterlijn.
-Alle hoopjes 1 meter links en rechts van de waarnemer worden geteld aan de hand van een mechanische teller.
-Het totaal wordt genoteerd (? in de Appsheet of in een notitieboekje).
+Alle hoopjes 1 meter links en rechts (een strook van 100 x 2 meter) van de waarnemer worden geteld aan de hand van een mechanische teller.
+Het totaal wordt genoteerd (in de Appsheet of in een notitieboekje).
 
 ```{=html}
 <!--
@@ -86,7 +104,7 @@ Subtitels gebruiken om elke stap te omschrijven.
 De strandkar wordt na afloop van het veldwerk afgespoeld (hogedrukreiniger) met (zoet) water om het zout af te spoelen.
 Indien dit niet gebeurd dan zal het ijzer snel roesten en zullen de strandkarren snel kapot gaan.
 
-De zeef wordt ook achteraf schoongespoten (hogedrukreiniger) om de gaten van de zeef vrij te maken.
+De zeef wordt best achteraf schoongespoten (met een hogedrukreiniger) of schoon geborsteld om de gaten van de zeef vrij te maken.
 
 ### Labo-verwerking
 
@@ -97,13 +115,17 @@ Dit om de F-Solv voldoende tijd te geven om de biota in de stalen te fixeren (st
 
 Via Bengaals Roze worden biota in de stalen gekleurd om het onderscheid tussen schelpengruis en organismen eenvoudiger te maken.
 
+Nu kan de determinatie van de bemonsterde soorten beginnen.
+Gebruik hiervoor een gespecialiseerd naslagwerk voor benthossoorten (polychaeten, crustaceaen, etc.).
+
 #### Biomassa-bepaling
 
 Het natgewicht van de ingezamelde organismen wordt bepaald.
 
 ## Registratie en bewaring van resultaten
 
-De soorten per staal en de densiteiten hiervan worden ingegeven op een spreadsheet op online opslaglocatie (Google drive).
+De soorten per staal en de densiteiten hiervan worden ingegeven op een spreadsheet op een online opslaglocatie (Google drive).
+Zo wordt er finaal een dataset bekomen met alle aangetroffen soorten per locatie en hun densiteiten.
 
 ```{=html}
 <!--
