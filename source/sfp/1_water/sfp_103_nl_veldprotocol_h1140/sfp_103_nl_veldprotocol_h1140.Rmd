@@ -1,0 +1,611 @@
+---
+title: "Veldprotocol benthosbemonstering H1140 Noordzeekust"
+subtitle: "Veldprotocol H1140B"
+author:
+  - name:
+      given: "Florian"
+      family: "Van Hecke"
+    email: "florian.vanhecke@inbo.be"
+    orcid: "0009-0004-3499-2279"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+    corresponding: true
+reviewer:
+  - name:
+      given: "Anouk"
+      family: "Organe"
+    email: "anouk.organe@inbo.be"
+    orcid: "0009-0006-1202-1863"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+  - name:
+      given: "Carl"
+      family: "Van Colen"
+    email: "carl.vancolen@inbo.be"
+    orcid: "0000-0002-9307-4484"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+file_manager:
+  - name:
+      given: "Toon"
+      family: "Westra"
+    email: "toon.westra@inbo.be"
+    orcid: "0000-0003-2478-9459"
+    affiliation: "Instituut voor Natuur- en Bosonderzoek (INBO)"
+keywords: ['H1140','Noordzeekust','benthos','Biodiversa','Natura2000','Natura 2000','veldprotocol','Kust','Noordzee','laagstrand, getijdenzone, strand']
+language: nl
+lang: nl-BE
+date: "`r Sys.Date()`"
+protocol_code: sfp-101-nl
+version_number: "2026.01"
+template_name: sfp
+theme: water
+project_name: Biodiversa Estuaria
+community: "inbo"
+publisher: Instituut voor Natuur- en Bosonderzoek (INBO)
+rightsholder:
+  - name:
+      given: Instituut voor Natuur- en Bosonderzoek (INBO)
+    email: info@inbo.be
+    ror: 00j54wy13
+funder:
+  - name:
+      given: Instituut voor Natuur- en Bosonderzoek (INBO)
+    email: info@inbo.be
+    ror: 00j54wy13
+site: bookdown::bookdown_site
+bibliography: referenties.yaml
+link-citations: TRUE
+license: CC-BY 4.0
+csl: https://raw.githubusercontent.com/citation-style-language/styles/master/research-institute-for-nature-and-forest.csl
+---
+
+```{=html}
+<!--
+Instructies bij opmaak van het protocol:
+
+Hieronder vind je de verschillende onderdelen van een protocol.
+In de bijhorende losse `Rmd` bestanden vind je een beschrijving wat er bij elk onderdeel vermeld moet worden.
+Het is in die bestanden dat je moet editeren.
+Niet alle onderdelen zijn altijd van toepassing.
+Laat in die gevallen de titels staan en vermeld expliciet "niet van toepassing".
+-->
+```
+```{r setup, include=FALSE}
+library(knitr)
+opts_chunk$set(
+  echo = FALSE,
+  eval = TRUE,
+  dpi = 300,
+  fig.width = 150 / 25.4,
+  fig.height = 100 / 25.4,
+  out.width = "100%",
+  warning = FALSE,
+  error = TRUE,
+  message = FALSE
+)
+library(dplyr)
+library(purrr)
+library(protocolhelper)
+library(pander)
+panderOptions("table.alignment.default", "left")
+metadata <- rmarkdown::metadata
+path_to_protocol <- get_path_to_protocol(metadata$protocol_code)
+type <- get_protocol_type(metadata$protocol_code, auto_identifier = TRUE)
+```
+
+# Metadata {.unnumbered}
+
+```{r metadata-table}
+revs <- map_chr(
+  metadata[["reviewer"]],
+  \(x) x$name |> paste(collapse = " ")
+)
+fms <-  map_chr(
+  metadata[["file_manager"]],
+  \(x) x$name |> paste(collapse = " ")
+)
+tibble(
+  reviewers = paste(revs, collapse = ", "),
+  documentbeheerder = fms,
+  protocolcode = metadata[["protocol_code"]],
+  versienummer = metadata[["version_number"]],
+  taal = metadata[["language"]],
+  thema = metadata[["theme"]]
+) %>%
+  pander::pander(split.tables = Inf)
+rm(revs, fms)
+```
+
+```{r results="asis"}
+sprintf("Controleer [deze tabel](../%s.html){target=\"_blank\"} om te zien of een meer recente versie beschikbaar is.", type) |> cat() # nolint
+```
+
+<!--chapter:end:index.Rmd-->
+
+# Wijzigingen t.o.v. vorige versies
+
+## [2026.01](../2026.01/index.html)
+
+-   ...
+
+```{=html}
+<!--
+Omschrijf hier welke wijzigingen er gebeurd zijn ten opzichte van de vorige versie. 
+Vermeld bij elk versienummer, de reden van de wijziging en - wanneer relevant - een beknopte beschrijving van de wijziging.
+Gesorteerd van recent naar oud. 
+
+## [2020.02](../2020.02/index.html)
+
+- Toevoeging van ontbrekende stap in het stappenplan
+- Verbetering van schrijffouten
+
+## [2020.01](../2020.01/index.html)
+
+- Eerste versie van het protocol
+-->
+```
+
+<!--chapter:end:NEWS.md-->
+
+# Afhankelijkheden
+
+```{=html}
+<!--
+Hier niets invullen.
+Indien er afhankelijkheden zijn deze invullen in de yaml sectie van `index.Rmd`
+-->
+```
+```{r dependencies}
+empty_table <- tibble(
+  protocol_code = character(),
+  version_number = character(),
+  params = character(),
+  appendix = logical()
+) %>%
+  add_row() %>%
+  rename(
+    `Protocolcode` = protocol_code,
+    `Versienummer` = version_number,
+    `Opgenomen als subprotocol` = appendix
+  ) %>%
+  pander(split.tables = Inf)
+
+if (exists("params")) {
+  if (!is.null(params$dependencies)) {
+    transpose(params$dependencies) %>%
+      as_tibble() %>%
+      mutate(protocol_code = as.character(protocol_code),
+             version_number = as.character(version_number),
+             params = as.character(params),
+             version_number = ifelse(params == "NA",
+                                     paste0("[", version_number, "](../",
+                                            version_number, "/", "index.html)"),
+                                     version_number),
+             appendix = as.logical(appendix)) %>%
+      rename(
+        `Protocolcode` = protocol_code,
+        `Versienummer` = version_number,
+        `Opgenomen als subprotocol` = appendix
+      ) %>%
+      pander(split.tables = Inf)
+  } else {
+    empty_table
+  }
+} else {
+  empty_table
+}
+rm(empty_table)
+```
+
+<!--chapter:end:01_afhankelijkheden.Rmd-->
+
+# Onderwerp
+
+## Definities en afkortingen
+
+```{=html}
+<!--
+Definities van begrippen en afkortingen die noodzakelijk zijn om dit document te begrijpen en het protocol op een gepaste manier te kunnen uitvoeren.
+-->
+```
+
+- MDK = Agentschap Mariene Dienstverlening en Kust
+
+## Doelstelling en toepassingsgebied
+
+<!-- description: start -->
+
+<!-- description: end -->
+
+```{=html}
+<!--
+Doelstelling: omschrijving in woorden waarvoor het protocol dient.
+Voorbeelden wat er met de gegevens kan gedaan worden.
+Probeer de doelstelling zo veel mogelijk generiek te beschrijven en vermijd projectspecifieke doelstellingen.
+Toepassingsgebied: bespreek hier onder welke condities het protocol kan gebruikt worden.
+-->
+```
+
+### Kadering
+
+Voor de zesjaarlijkse habitatrichtlijnrapportage is er nood aan een monitoringsprogramma om toe te laten de ecologische staat (criterium structuur en functie) van beschermde habitattypes te bepalen.
+Een goede ecologische toestand van het habitattype wordt bereikt bij een voldoende diverse en aanwezige inheemse soortengemeenschap, gekwantificeerd door een benthische index.
+Habitattype 1140 - "Slik- en zandplaten die bij laagtij droogvallen" wordt gekenmerkt door zijn uniek benthische soortengemeenschap.
+Dit habitattype komt in Vlaanderen voor langs de getijdenzone van de Noordzeekust (eerder hoogdynamisch milieu blootgesteld aan directe golfslag van de Noordzee) alsook de getijdenzone van de IJzermonding en het Zwin (eerder beschut, laagdynamisch milieu).
+
+### Doelstelling
+
+Dit protocol beschrijft de staalnamemethodiek voor het Noordzeestrand voor het bepalen van de ecologische toestand van de lokale benthosgemeenschap met als doel een uitspraak te doen voor de ecologische toestand van het hele Noordzeestrand( hoogdynamische subtype H1140B) voor habitattype 1140 voor elke 6-jaarlijkse rapportage.
+Het protocol omvat de staalname in het veld en de procedure voor verwerking in het labo.
+
+<!--chapter:end:02_onderwerp.Rmd-->
+
+# Beperkingen van het protocol
+
+```{=html}
+<!--
+Alleen in te vullen indien van toepassing.
+Bespreek onder welke condities het protocol niet gebruikt kan worden of wanneer afwijkingen nodig zijn ten opzichte van het standaard protocol.
+Vermeld hier ook mogelijke interferenties, knelpunten, ...
+-->
+```
+
+- Om een zo groot mogelijke getijdenzone te kunnen bemonsteren (tussen hoogwater en laagwater/LAT) dient de staalname te gebeuren bij extreem laagtij, zodat ook de benthosgemeenschap van extreem laagwater bemonsterd kan worden.
+  De omstandigheden zijn hiervoor ideaal in de voorjaars (maart)- of najaarperiode (september/oktober).
+  De voorjaarperiode is niet wenselijk gezien de voorgaande wintermortaliteit (densiteiten van soorten zullen in deze periode laag zijn).
+
+- Weersomstandigheden; Bij een sterke wind zal het getij niet zijn normale cyclus volgen en kunnen locaties bij laagwater niet toegankelijk zijn (indien de wind de golven hoger het strand op stuwt).
+  Het is dus aangeraden om bij een relatief kalme zee het veldwerk uit te voeren.
+
+- Voer het veldwerk steeds met minstens 2 personen uit.
+  Dit om de werklast doenbaar te houden en een veilige marge tussen staalnamepunten te behouden (het getij wacht op niemand).
+  Ook in het licht van veiligheid (werk nabij water en in de brandingszone) is dit aangewezen.
+
+- Lokale variatie in het strandprofiel: Zwinnen en geulen op het strand kunnen voor veel variatie zorgen in bemonsterde soorten en densiteiten en een vertekend beeld geven van de algehele toestand van het strand.
+  Door op voorhand de locaties te screenen om locaties met een meer gelijdelijke overgang van hoog- naar laagwaterlijn te selecteren voor het veldwerk kan deze variatie voorkomen worden.
+
+- Locatie ten opzichte van strandhoofden (golfbrekers, rijen van paaltjes, pieren etc.): Probeer steeds ver genoeg van strandhoofden het transect uit te voeren of tussen 2 strandhoofden in.
+  Dit om het hoogdynamische deel van het Noordzeestrand te bemonsteren.
+
+<!--chapter:end:03_beperkingen.Rmd-->
+
+# Principe
+
+```{=html}
+<!--
+Korte omschrijving van de principes waarop het protocol gebaseerd is.
+Bijvoorbeeld het principe achter het nemen van mengmonsters, principe achter visueel inschatten van de bedekking van een plant, ...
+-->
+```
+
+Dit protocol beschrijft de methodiek voor het bepalen van densiteiten en soortenrijkdom van de benthosgemeenschap aan de Noordzeekust voor habitattype 1140.
+De voorgestelde methode moet garanderen dat het geanalyseerde staal representatief is voor de actuele situatie op het moment van staalname en precieze zone in de getijdenzone tussen hoog- en laagwater.
+
+Via dit protocol zou elke medewerker in staat moeten zijn om op een correcte en repliceerbare manier de benthosstalen (en sedimentstalen) te verzamelen.
+
+<!--chapter:end:04_principe.Rmd-->
+
+# Vereiste competenties
+
+```{=html}
+<!--
+Omschrijving van de basiskennis (bv. kennis van bepaalde soorten) en vaardigheden (bv. bepaalde apparatuur kunnen bedienen), die de gebruiker van het protocol moet hebben om het protocol op een gepaste manier te kunnen uitvoeren.
+Eventueel kan er verwezen worden naar bepaalde opleidingen.
+-->
+```
+
+- Medewerkers die voor dit veldwerk ingeschakeld worden moeten kunnen zwemmen (veiligheidsvoorschrift).
+
+- De medewerker moet in staat zijn om schepkokerworm (*Lanice conchilega*)-kokertjes en wadpier/zeepier-hoopjes (*Arenicola marina*) te herkennen in het veld.
+
+- Voldoende kennis van benthos om soorten te kunnen determineren in het labo.
+
+<!--chapter:end:05_competenties.Rmd-->
+
+# Benodigdheden
+
+## Apparatuur
+
+```{=html}
+<!--
+Opsomming van de apparatuur die nodig is en verwijzingen naar de `sip`'s (Standaard Instrument Procedure; `<protocol-code>-YYYY.NN`) indien die er zijn.
+Indien geen specifiek `sip`'s voorhanden, illustreer de toegelaten apparatuur met foto's, geef het exacte type apparatuur mee, ...
+-->
+```
+
+- **Multimeter** om saliniteit, zuurstofgehalte en conductiviteit te meten
+
+- **Trimble-GPS** om bemonsterede locaties digitaal vast te leggen
+
+- **Smartphone** om gegevens in te voeren( Appsheet) en foto's te nemen
+
+## Materiaal
+
+```{=html}
+<!--
+Opsomming van gebruikte materialen.
+Duidelijk aangeven welke materialen toelaatbaar zijn, welke volumes, afmetingen, materiaal, ... 
+Vermeld bijvoorbeeld niet staalnamepotje, maar wel: vierkant flesje, volume 250 ml, gegradueerd, vervaardigd uit `PE`, met afsluitbare deksel uit `PP`.
+-->
+```
+
+- **Boxcore**
+
+- **Zeef**
+
+- **Spade**
+
+- **Emmer** en **spuitfles**
+
+- **Waadpak** (eventueel laarzen)
+
+- **Strandkar** om materiaal te vervoeren
+
+- **Stokken** (bamboe of dergelijks) om staalnamepunten te markeren
+
+- **Steekbuis** van \_\_ cm lang en diameter van \_\_ cm + bijkomende **stamper** om het staal uit te duwen
+
+- **1/2L-potten** om gezeefde benthosstalen in te bewaren
+
+- **Potjes** voor sedimentstalen
+
+- Brede **trechter**
+
+- **Schepje** of lepels om zeef mee te legen
+
+- **Borstel** om zeef mee te kuisen
+
+- **Handschoenen** om F-solv te hanteren
+
+- **Mechanische teller** voor de schelpkokerwormtelling
+
+- Warme en waterdichte kledij en reservekleding
+
+- Notitieboekje en potlood (indien smartphone nat wordt of niet meer werkt)
+
+![Figuur 1; Boxcore](media/Boxcore.jpg)
+
+![Figuur 2; Zeef](media/Zeef.JPG)
+
+## Reagentia en oplossingen (indien van toepassing)
+
+```{=html}
+<!--
+Een opsomming van reagentia, welke zuiverheid, volume, veiligheidsvoorschriften.
+Bijvoorbeeld. Zwavelzuur (`H2SO4`), geconcentreerd (96%), pro analyse en veiligheidsinfo (sterk zuur, bijtend, gebruik handschoenen, bril en masker bij gebruik)
+Een opsomming van oplossingen, welke zuiverheid, volume, veiligheidsvoorschriften.
+Indien deze oplossingen zelf worden bereid, vermeld dan ook de bereidingswijze.
+bijvoorbeeld: Zwavelzuur `1M`: verdun zwavelzuur geconcentreerd 18 maal met `ultrapuur` water.
+Opgelet: giet altijd zwavelzuur bij water en nooit omgekeerd!
+-->
+```
+
+- **F-solv** om n het veld stalen mee te fixeren
+- **Bengaals roze** om organismen in de stalen te kleuren
+
+<!--chapter:end:06_benodigdheden.Rmd-->
+
+# Werkwijze
+
+## Voorbereidingen
+
+Om een representatieve bemonstering voor het hele habitat(sub)type uit te voeren dienen voldoende gespreide en herhaalde (met replicaten) staalnames uitgevoerd te worden om de finale dataset waarop een uitspraak over het hele habitat(sub)type gedaan wordt te bekomen.
+
+Van zodra de locaties (stranden) gekozen zijn en de planning vastligt kunnen exacte locaties van de transecten vastgelegd worden.
+Belangrijk hiervoor is rekening te houden met de getijdencyclus.
+De staalname moet uitgevoerd worden van hoogwater (de hoogste waterstand) tot laagwater (de laagste waterstand, kort voor het water weer begint te stijgen).
+De tijden van hoog- en laagwater worden op voorhand opgezocht (zie Getijtafels Kust aangeleverd door MDK van Nieuwpoort, Oostende, Blankenberge en Zeebrugge) en het moment van staalname wordt hierop afgestemd.
+Het is aangewezen om op voorhand a.d.h.v. orthofoto's en een veldbezoek de transecten te kiezen.
+Zorg dat het transect ver genoeg van eventuele aanwezige strandhoofden ligt en een continue overgang van hoog- naar laagwater garandeert (zie ook hoofdstuk beperkingen van het protocol).
+
+Elk half uur wordt een nieuw punt bemonsterd, leg deze tijdstippen op voorhand vast in de in te vullen dataset (Appsheet via smartphone is makkelijk raadpleegbaar in het veld).
+
+Er wordt ruim op voorhand op locatie afgesproken om het getij niet te missen.
+Eens aan het hoogwaterpunt op het afgesproken uur van de getijtafel kan er gestart worden met de veldprocedure.
+
+Laad al het materiaal in de strandkar (dubbelcheck dat alles mee is, er is vaak geen tijd om tussendoor nog materiaal te gaan halen).
+
+## Uitvoering
+
+### In het veld (deel 1)
+
+#### Locatiebepaling
+
+Er wordt naar de vooraf bepaalde locatie gegaan.
+Indien het een strand met golfbrekers betreft dan wordt in het midden tussen 2 golfbrekers een transect uitgevoerd, of ver genoeg verwijderd (minimum 50 meter) van een golfbreker (indien er slechts 1 aanwezig is).
+Zorg ervoor dat het transect loodrecht op de kust (en dus ook de golfslag) ligt.
+Begin op het moment van hoogwater aan de hoogwaterlijn (brandingszone).
+Elk half uur wordt er een nieuw punt bemonsterd langs de terugtrekkende zee tot op het moment van laagwater (Zie \@ref(fig:Figuur3)).
+
+```{r Figuur3, fig.cap="Overzicht staalnamepunten per strandlocatie."}
+knitr::include_graphics("./media/Figuur H1140.jpg")
+```
+
+#### Inmeten staalnamepunt
+
+Gebruik de Trimble-GPS om het staalnamepunt te digitaliseren.
+Steek hierna een stok op de exacte plek van inmeten.
+Aan de hand van de stokken kan het afgelegde traject beter gevisualiseerd worden (om een rechte lijn aan te houden).
+
+#### Staalname benthos
+
+Per staalnamepunt worden 2 stalen (replicaten) genomen, label ze als \_A en \_B.
+Steek de boxcore in het zand (zo diep als comfortabel mogelijk is).
+De boxcore een beetje heen en weer wiegen bij het duwen helpt.
+Neem een foto van de boxcore (waarop het omliggende strand zichtbaar is) en voer dit in in de Appsheet.
+Per staalnamepunt heb je zo 2 foto's van de boxcore waarop het sediment te zien is.
+Noteer de hoogte (vanaf de rand tot de bodem) tot waar de boxcore uitsteekt (in de Appsheet).
+Vul de zeef met de inhoud van de boxcore (Zie \@ref(fig:Figuur4)).
+
+Zeef het zand uit de zeef met zeewater (in de brandingszone) tot er alleen nog schelpfragmenten en biota overblijven (deze kunnen te klein zijn om met het blote oog te spotten; zie \@ref(fig:Figuur5)).
+Vul de 2L-pot met de inhoud van de zeef.
+
+```{r Figuur4, fig.cap="Methodiek zeef vullen met inhoud boxcore."}
+knitr::include_graphics("./media/Methode_boxcore.jpg")
+```
+
+```{r Figuur5, fig.cap="Methodiek zeven van zand in brandingszone."}
+knitr::include_graphics("./media/Methode_zeef.jpg")
+```
+
+Uiteindelijk bekom je dus 2 gevulde 2L-potten voor het staalnamepunt, 1 voor elke boxcore.
+Fixeer de stalen met F-solv; gebruik hiervoor handschoenen.
+Vul de potten zodat het bemonsterde materiaal volledig ondergedompeld zijn in de vloeistof (vuistregel = 1 eenheid staal + 1 eenheid F-solv per pot).
+Schud en keer de potten zodat de vloeistof in het volledige staal gemengd is.
+
+Indien de zeef verstopt raakt met schelpfragmenten kan het zeven moeizamer gaan.
+Gebruik in dit geval een borstel om de verstopte gaten weer vrij te maken.
+
+#### Staalname sediment
+
+Per staalnamepunt wordt 1 sedimentstaal genomen.
+Steek de steekbuis zo'n 10 a 15 cm diep in de bodem.
+Haal ze er met een zijwaartse beweging uit (zodat het staal er niet uit valt), en gebruik de stamper om het staal in een potje uit te duwen.
+
+#### Saliniteit, zuurstof en conductiviteitsmeting
+
+Gebruik hiervoor de multimeter.
+Vul de emmer met zeewater en laat hierin de 2 meetsondes liggen.
+Wacht enkele minuten tot de meting uitgevoerd is en de waarden stabiel zijn.
+Noteer de saliniteit (sal), zuurstof (% O2-verzadiging) en conductiviteit (µS/cm) in het notitieboekje/Appsheet onder de juiste staalnamecode.
+
+### In het veld (deel 2)
+
+Nadat er tot aan de laagwaterlijn bemonsterd is wordt een transect-telling van schelpkokerwormkokertjes uitgevoerd ter hoogte van de laagwaterlijn.
+
+#### Schelpkokerwormtelling
+
+Over een afstand van 100 meter wordt het strand afgelopen ongeveer 10 meter boven de laagwaterlijn.
+Alle hoopjes 1 meter links en rechts (een strook van 100 x 2 meter) van de waarnemer worden geteld aan de hand van een mechanische teller.
+Het totaal wordt genoteerd (in de Appsheet of in een notitieboekje).
+
+```{=html}
+<!--
+Gedetailleerde omschrijving van alle stappen die doorlopen moeten worden om het protocol uit te voeren.
+Subtitels gebruiken om elke stap te omschrijven.
+-->
+```
+
+### In het veld (deel 3) - nazorg materiaal
+
+De strandkar wordt na afloop van het veldwerk afgespoeld (hogedrukreiniger) met (zoet) water om het zout af te spoelen.
+Indien dit niet gebeurd dan zal het ijzer snel roesten en zullen de strandkarren snel kapot gaan.
+
+De zeef wordt best achteraf schoongespoten (met een hogedrukreiniger) of schoon geborsteld om de gaten van de zeef vrij te maken.
+
+### Labo-verwerking
+
+#### Benthos-verwerking
+
+Na minstens 90 dagen na staalname wordt de benthos-verwerking uitgevoerd.
+Dit om de F-Solv voldoende tijd te geven om de biota in de stalen te fixeren (stabilisatieperiode).
+
+Via Bengaals Roze worden biota in de stalen gekleurd om het onderscheid tussen schelpengruis en organismen eenvoudiger te maken.
+
+Nu kan de determinatie van de bemonsterde soorten beginnen.
+Gebruik hiervoor een gespecialiseerd naslagwerk voor benthossoorten (polychaeten, crustaceaen, etc.).
+
+#### Biomassa-bepaling
+
+Het natgewicht van de ingezamelde organismen wordt bepaald.
+
+## Registratie en bewaring van resultaten
+
+De soorten per staal en de densiteiten hiervan worden ingegeven op een spreadsheet op een online opslaglocatie (Google drive).
+Zo wordt er finaal een dataset bekomen met alle aangetroffen soorten per locatie en hun densiteiten.
+
+```{=html}
+<!--
+Opsomming van alle resultaten die bekomen worden na de uitvoering van het protocol en hoe die resultaten geregistreerd, bewaard of opgeslagen moeten worden.
+Voor metingen of observaties: verwijs naar invulformulier (met versienummer; invulformulier toevoegen in bijlage; eventueel bepaalde zaken van invulformulier verduidelijken) en/of naar apparatuur en/of softwareprogramma indien gegevens digitaal worden ingevoerd (verwijs naar `sip` (standaard instrument protocol, `<protocol-code>-YYYY.NN`) indien beschikbaar; indien geen sip beschikbaar, geef de nodige instructies om gegevens op gepaste wijzen in te kunnen geven).
+Voor staalnames: geef aan hoe de stalen bewaard, gelabeld en vervoerd moeten worden.
+Geef aan of de stalen voorbehandeld moeten worden.
+Voor digitale foto’s en/of andere digitale bestanden: geef aan hoe en waar deze bestanden moeten worden opgeslagen.
+Geef eventueel aan welke bestandsnamen aan de bestanden moeten gegeven worden.
+-->
+```
+
+<!--chapter:end:07_werkwijze.Rmd-->
+
+# Kwaliteitszorg
+
+```{=html}
+<!--
+Vermeld alle acties bij het uitvoeren van het protocol om tot kwaliteitsvolle resultaten te komen.
+Daarnaast kan ook een checklist toegevoegd worden om na te gaan of alle stappen van het veldprotocol op een correcte manier doorlopen zijn (bv. Zijn alle velden in veldformulier ingevuld, zijn alle stalen gelabeld, ...).
+Indien er niet aan bepaalde kwaliteitscriteria voldaan wordt, kan er eventueel verwezen worden naar corrigerende maatregelen.
+In dit onderdeel kunnen ook bepaalde interkalibratie-oefeningen vermeld worden, die bijvoorbeeld voorafgaand aan elk veldseizoen worden uitgevoerd door de gebruikers van het protocol. 
+-->
+```
+
+Volg het protocol nauwgelet om de reproduceerbaarheid van de resultaten te garanderen.
+Gezien de monitoring over meerdere jaren doorgaat is dit van groot belang.
+
+Na de staalname mag de labo-analyse pas na 90 dagen uitgevoerd worden om de F-Solv voldoende tijd te gunnen om de stalen te kunnen fixeren.
+
+Opgedane terreinkennis (per strand) over bereikbaarheid, parkeerlocatie, mogelijke problemen,...
+worden genoteerd in een gedeeld bestand op de Google Drive.
+
+<!--chapter:end:08_kwaliteitszorg.Rmd-->
+
+# Veiligheid
+
+```{=html}
+<!--
+Alle aandachtspunten in verband met veilig werken.
+-->
+```
+
+Wegens werk in de brandingszone van de kust is het noodzakelijk dat de medewerker in staat is om te zwemmen.
+VOor het gebruik van F-Solv voor het fixeren van de stalen is het noodzakelijk om niet-doorlaatbare handschoenen aan te doen.
+
+
+<!--chapter:end:09_veiligheid.Rmd-->
+
+# Samenvatting
+
+```{=html}
+<!--
+Een samenvattende opsomming van de te volgen stappen.
+Gebruik eventueel een stroomschema indien dit het protocol kan verduidelijken.
+-->
+```
+
+
+<!--chapter:end:10_samenvatting.Rmd-->
+
+# Referenties {.unnumbered}
+
+::: {#refs}
+\item
+:::
+
+
+<!--chapter:end:11_referenties.Rmd-->
+
+# (APPENDIX) Bijlagen {.unnumbered}
+
+<!--chapter:end:12_appendices.Rmd-->
+
+```{r, results="asis"}
+if (exists("params")) {
+  if (!is.null(params$dependencies)) {
+    mdfiles <- paste0(map_chr(params$dependencies, "protocol_code"),
+                      "-",
+                      map_chr(params$dependencies, "version_number"),
+                      ".md")
+    child_docs <- file.path(map_chr(params$dependencies, "version_number"),
+                            mdfiles)
+
+    child_docs <- child_docs[map_lgl(params$dependencies, "appendix")]
+
+    if (length(child_docs) > 0) {
+      res <- map(child_docs, knit_child, quiet = TRUE)
+      cat(
+        c("# (PART) Subprotocols {.unnumbered}", "", unlist(res)), sep = "\n"
+      )
+    }
+  }
+}
+```
+
+<!--chapter:end:13_subprotocols.Rmd-->
+
