@@ -59,9 +59,13 @@ Vermeld bijvoorbeeld niet staalnamepotje, maar wel: vierkant flesje, volume 250 
 
 - Notitieboekje en potlood (indien smartphone nat wordt of niet meer werkt)
 
-![Boxcore](media/Boxcore.jpg)
+```{r Figuur1, fig.cap="Boxcore"}
+knitr::include_graphics("./media/Boxcore.jpg")
+```
 
-![Zeef](media/Zeef.JPG)
+```{r Figuur2, fig.cap="Zeef"}
+knitr::include_graphics("./media/Zeef.jpg")
+```
 
 ## Reagentia en oplossingen (indien van toepassing)
 
